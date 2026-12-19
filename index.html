@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamePortal - Trang Chủ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">GAME<span>PORTAL</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Trang Chủ</a></li>
+            <li><a href="featured.html">Game Nổi Bật</a></li>
+            <li><a href="categories.html">Thể Loại</a></li>
+            <li><a href="login.html">Đăng Nhập</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Chào Mừng Đến Với GamePortal</h1>
+            <p>Khám phá những tựa game được đánh giá cao, tìm hiểu các thể loại đa dạng và đắm chìm trong thế giới game thế hệ mới.</p>
+            <a href="featured.html" class="btn">Khám Phá Ngay</a>
+        </div>
+    </header>
+
+    <main class="home-main">
+        <!-- Banner quảng cáo: tự chuyển mỗi 5 giây, bấm để xem game -->
+        <section class="promo-slider" aria-label="Quảng cáo nổi bật">
+            <span class="ad-tag">Quảng cáo</span>
+
+            <a class="promo-slide active" href="chi-tiet-neon-cyberpunk-2088.html">
+                <img src="images/neon-cyberpunk-2088-hero.jpg" alt="Thành phố Neon Cyberpunk 2088 về đêm">
+                <div class="promo-text">
+                    <h2>Neon Cyberpunk 2088</h2>
+                    <p>Thế giới mở đô thị tương lai đang chờ bạn. Nhập mã <strong>WELCOME20</strong> trong giỏ hàng để giảm 20%.</p>
+                    <span class="btn">Xem Ngay</span>
+                </div>
+            </a>
+
+            <a class="promo-slide" href="chi-tiet-realm-of-legends.html">
+                <img src="images/realm-of-legends-hero.jpg" alt="Vương quốc trong Realm of Legends">
+                <div class="promo-text">
+                    <h2>Realm of Legends</h2>
+                    <p>Chinh phục quái vật huyền thoại và giành lại vương quốc trong hành trình sử thi.</p>
+                    <span class="btn">Khám Phá</span>
+                </div>
+            </a>
+
+            <a class="promo-slide" href="chi-tiet-velocity-strike.html">
+                <img src="images/velocity-strike-hero.jpg" alt="Trận đấu Velocity Strike">
+                <div class="promo-text">
+                    <h2>Velocity Strike</h2>
+                    <p>Bắn súng chiến thuật 5v5 hoàn toàn miễn phí. Tải về và vào trận ngay hôm nay.</p>
+                    <span class="btn">Nhận Miễn Phí</span>
+                </div>
+            </a>
+
+            <a class="promo-slide" href="chi-tiet-iron-dominion.html">
+                <img src="images/iron-dominion-hero.svg" alt="Đế chế cơ khí Iron Dominion">
+                <div class="promo-text">
+                    <h2>Iron Dominion</h2>
+                    <p>Xây đế chế thép, giữ đường tiếp tế và nghiền nát đối thủ trên bản đồ chiến thuật.</p>
+                    <span class="btn">Khám Phá</span>
+                </div>
+            </a>
+
+            <div class="promo-dots">
+                <button type="button" class="promo-dot active" aria-label="Quảng cáo 1"></button>
+                <button type="button" class="promo-dot" aria-label="Quảng cáo 2"></button>
+                <button type="button" class="promo-dot" aria-label="Quảng cáo 3"></button>
+                <button type="button" class="promo-dot" aria-label="Quảng cáo 4"></button>
+            </div>
+        </section>
+
+        <!-- Game được yêu thích -->
+        <div class="section-head">
+            <h2 class="page-title">Game Được Yêu Thích</h2>
+            <a class="section-link" href="featured.html">Xem tất cả game &rarr;</a>
+        </div>
+        <div class="home-grid">
+            <div class="card">
+                <img src="images/shadows-of-eldoria.jpg" alt="Hiệp sĩ dark fantasy" loading="lazy">
+                <div class="card-body">
+                    <h3>Shadows of Eldoria</h3>
+                    <p>Game hành động dark-fantasy đầy thử thách với lối cận chiến gay cấn và truyền thuyết cổ xưa.</p>
+                    <span class="tag">Souls-like</span>
+                    <div class="card-footer">
+                        <span class="price">480.000₫</span>
+                        <a href="chi-tiet-shadows-of-eldoria.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/starlight-vanguard.jpg" alt="Chiến tranh không gian" loading="lazy">
+                <div class="card-body">
+                    <h3>Starlight Vanguard</h3>
+                    <p>Chỉ huy hạm đội liên hành tinh và tham gia những trận không chiến khoa học viễn tưởng tốc độ cao.</p>
+                    <span class="tag">Sci-Fi</span>
+                    <div class="card-footer">
+                        <span class="price">520.000₫</span>
+                        <a href="chi-tiet-starlight-vanguard.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/apex-overdrive.jpg" alt="Xe đua" loading="lazy">
+                <div class="card-body">
+                    <h3>Apex Overdrive</h3>
+                    <p>Đua xe đường phố tốc độ cao với siêu xe tùy chỉnh và hiệu ứng thời tiết chân thực.</p>
+                    <span class="tag">Đua Xe</span>
+                    <div class="card-footer">
+                        <span class="price">380.000₫</span>
+                        <a href="chi-tiet-apex-overdrive.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/hollow-crown.svg" alt="Hiệp sĩ Hollow Crown" loading="lazy">
+                <div class="card-body">
+                    <h3>Hollow Crown</h3>
+                    <p>Hành động cận chiến khắc nghiệt trong một vương miện đổ nát, nơi mỗi cái chết dạy một nhịp đỡ.</p>
+                    <span class="tag">Souls-like</span>
+                    <div class="card-footer">
+                        <span class="price">470.000₫</span>
+                        <a href="chi-tiet-hollow-crown.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/iron-dominion.svg" alt="Đế chế cơ khí Iron Dominion" loading="lazy">
+                <div class="card-body">
+                    <h3>Iron Dominion</h3>
+                    <p>Xây dựng đế chế công nghiệp, khai thác tài nguyên và chỉ huy quân đoàn cơ khí trên bản đồ chiến lược rộng lớn.</p>
+                    <span class="tag">Chiến Thuật</span>
+                    <div class="card-footer">
+                        <span class="price">420.000₫</span>
+                        <a href="chi-tiet-iron-dominion.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/pitch-masters.svg" alt="Sân bóng Pitch Masters" loading="lazy">
+                <div class="card-body">
+                    <h3>Pitch Masters</h3>
+                    <p>Đá bóng đường phố 5 người, chú trọng kỹ thuật cá nhân, lối chơi một chạm và giải đấu khu phố.</p>
+                    <span class="tag">Thể Thao</span>
+                    <div class="card-footer">
+                        <span class="price">290.000₫</span>
+                        <a href="chi-tiet-pitch-masters.html" class="btn-outline">Chi Tiết</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Hai ô quảng cáo nhỏ -->
+        <div class="ad-row">
+            <a class="ad-tile" href="chi-tiet-apex-overdrive.html" style="background-image: url('images/apex-overdrive-1.jpg');">
+                <span class="ad-tag">Quảng cáo</span>
+                <div class="ad-text">
+                    <h3>Apex Overdrive</h3>
+                    <p>Siêu xe, đường phố, tốc độ. Vào đường đua ngay.</p>
+                </div>
+            </a>
+
+            <div class="ad-tile ad-tile-coupon">
+                <span class="ad-tag">Khuyến mãi</span>
+                <div class="ad-text">
+                    <h3>Giảm giá cho đơn hàng</h3>
+                    <p>Nhập mã trong giỏ hàng để được giảm giá.</p>
+                    <div class="coupon-codes">
+                        <span>GAMEPORTAL10 &middot; -10%</span>
+                        <span>WELCOME20 &middot; -20%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">GAME<span>PORTAL</span></div>
+                <p>Điểm đến của mọi tín đồ game, khám phá thế giới game thế hệ mới.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Liên Kết Nhanh</h4>
+                <ul>
+                    <li><a href="index.html">Trang Chủ</a></li>
+                    <li><a href="featured.html">Game Nổi Bật</a></li>
+                    <li><a href="categories.html">Thể Loại</a></li>
+                    <li><a href="login.html">Đăng Nhập</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Kết Nối Với Chúng Tôi</h4>
+                <ul>
+                    <li><a href="https://www.facebook.com/profile.php?id=61569557705372" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://discord.gg/3CeY6CC4q" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                    <li><a href="https://www.youtube.com/@DUCMINHDUCMINH-u1c" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GamePortal.ban quyen duc minh</p>
+        </div>
+    </footer>
+    <script src="games-data.js"></script>
+    <script src="common.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
